@@ -6,6 +6,7 @@
       "id": "ciclo1",
       "titulo": "PRIMER CICLO",
       "fechas": "04 NOV – 06 NOV",
+      "podio": false,
       "rendimiento": [
         { "encuestador": "ALEX J", "can": 14, "pen": 9, "rea": 16, "rec": 1, "ver": 1, "asig": 41 },
         { "encuestador": "DIEGO", "can": 18, "pen": 3, "rea": 21, "rec": 0, "ver": 0, "asig": 42 },
@@ -41,6 +42,7 @@
       "id": "ciclo2",
       "titulo": "SEGUNDO CICLO",
       "fechas": "07 NOV – 10 NOV",
+      "podio": false,
       "rendimiento": [
         { "encuestador": "ALEX J", "can": 15, "pen": 7, "rea": 11, "rec": 1, "ver": 0, "asig": 34 },
         { "encuestador": "DIEGO", "can": 18, "pen": 0, "rea": 17, "rec": 1, "ver": 0, "asig": 36 },
@@ -76,6 +78,7 @@
       "id": "ciclo3",
       "titulo": "TERCER CICLO",
       "fechas": "11 NOV – 12 NOV",
+      "podio": false,
       "rendimiento": [
         { "encuestador": "ALEX J", "can": 12, "pen": 5, "rea": 6, "rec": 2, "ver": 0, "asig": 25 },
         { "encuestador": "DIEGO", "can": 9, "pen": 2, "rea": 15, "rec": 0, "ver": 0, "asig": 26 },
@@ -107,10 +110,11 @@
         { "encuestador": "ZUREYA", "super": 95 }
       ]
     },
-   {
+    {
       "id": "ciclo4",
       "titulo": "CUARTO CICLO",
       "fechas": "13 NOV – 17 NOV",
+      "podio": false,
       "rendimiento": [
         { "encuestador": "ALEX J", "can": 15, "pen": 3, "rea": 11, "rec": 0, "ver": 1, "asig": 30 },
         { "encuestador": "DIEGO", "can": 15, "pen": 8, "rea": 25, "rec": 0, "ver": 0, "asig": 48 },
@@ -118,7 +122,7 @@
         { "encuestador": "JOSE ROMERO", "can": 18, "pen": 3, "rea": 10, "rec": 0, "ver": 0, "asig": 31 },
         { "encuestador": "KATHERINE P", "can": 10, "pen": 3, "rea": 17, "rec": 0, "ver": 0, "asig": 30 },
         { "encuestador": "LISBETH P", "can": 15, "pen": 5, "rea": 14, "rec": 0, "ver": 0, "asig": 34 },
-        { "encuestador": "MARIA JOSE", "can": 3, "pen": 0, "rea": 3, "rec": 0, "ver": 0, "asig": 6 },
+        { "encuestador": "MARIA JOSE", "can": 3, "pen": 30, "rea": 3, "rec": 0, "ver": 0, "asig": 36 },
         { "encuestador": "MARTIN", "can": 6, "pen": 3, "rea": 24, "rec": 0, "ver": 3, "asig": 36 },
         { "encuestador": "SAYDIS R", "can": 7, "pen": 5, "rea": 16, "rec": 2, "ver": 0, "asig": 30 },
         { "encuestador": "VERONICA", "can": 13, "pen": 9, "rea": 8, "rec": 0, "ver": 0, "asig": 30 },
@@ -145,6 +149,7 @@
       "id": "ciclo5",
       "titulo": "QUINTO CICLO",
       "fechas": "18 NOV – 21 NOV",
+      "podio": false,
       "rendimiento": [
         { "encuestador": "ALEX J", "can": 20, "pen": 6, "rea": 17, "rec": 0, "ver": 2, "asig": 45 },
         { "encuestador": "DIEGO", "can": 17, "pen": 3, "rea": 21, "rec": 0, "ver": 1, "asig": 42 },
@@ -178,4 +183,3 @@
     }
   ]
 }
-    
