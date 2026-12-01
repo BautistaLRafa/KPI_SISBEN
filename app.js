@@ -260,7 +260,7 @@ function mostrarCiclo(mesId, cicloId) {
   if (infoBar) infoBar.style.display = 'flex';
 
   const cData = datosMensuales[mesId].ciclos.find(c => c.id === cicloId);
-  renderizarDashboard(cData, cData);
+  renderizarDashboard(cData, null);
 }
 
 function mostrarInformacion() {
@@ -402,7 +402,7 @@ function calcularMetricas(rendimiento, supervision, isGlobal = false) {
   return calculados;
 }
 
-function generarPodioSiAplica(cicloData, rendimientoCalc) {
+function generarPodioSiAplica(mData, rendimientoCalc) {
   let podiumContainer = document.getElementById('podium-section');
   
   if (!podiumContainer) {
@@ -418,7 +418,11 @@ function generarPodioSiAplica(cicloData, rendimientoCalc) {
 
   if (!podiumContainer) return;
 
-  const habilitarPodio = Boolean(cicloData && cicloData.podio === true);
+  const habilitarPodio = Boolean(
+    mData &&
+    Array.isArray(mData.ciclos) &&
+    mData.ciclos.some(c => c.podio === true)
+  );
 
   if (!habilitarPodio || !rendimientoCalc || rendimientoCalc.length < 3) {
     podiumContainer.style.display = 'none';
