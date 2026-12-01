@@ -5,7 +5,8 @@
     {
       "id": "ciclo1",
       "titulo": "PRIMER CICLO",
-      "fechas": "00 DIC – 00 DIC",
+      "fechas": "01 DIC – 03 DIC",
+      "podio": false,
       "rendimiento": [
         { "encuestador": "ALEX J", "can": 0, "pen": 0, "rea": 0, "rec": 0, "ver": 0, "asig": 0 },
         { "encuestador": "DIEGO", "can": 0, "pen": 0, "rea": 0, "rec": 0, "ver": 0, "asig": 0 },
